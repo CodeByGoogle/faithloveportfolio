@@ -1,0 +1,237 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fff5f6;
+    color: #593c46;
+    line-height: 1.8;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #ffe1e8, #fff5f6, #fce0e8);
+}
+
+.heart {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.small-text {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #b45d78;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 55px;
+    color: #b44e70;
+    margin-bottom: 20px;
+}
+
+.intro {
+    max-width: 500px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    background: #bd5878;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #913b59;
+    transform: translateY(-3px);
+}
+
+#apology {
+    padding: 100px 25px;
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+h2 {
+    color: #b44e70;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+#apology p {
+    font-size: 18px;
+}
+
+.memories {
+    padding: 70px 25px;
+    text-align: center;
+    background: #fff0f3;
+}
+
+.memory-intro {
+    margin-bottom: 35px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+footer {
+    text-align: center;
+    padding: 70px 25px;
+    background: #f8dce4;
+}
+
+footer p {
+    max-width: 500px;
+    margin: 10px auto;
+}
+
+.signature {
+    color: #b44e70;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .gallery img {
+        height: 280px;
+    }
+}
+
+/* Final Love Message */
+.final-message {
+    max-width: 750px;
+    margin: 80px auto;
+    padding: 50px 30px;
+    text-align: center;
+    background: #fff0f5;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(180, 70, 110, 0.12);
+}
+
+.final-message .heart {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.final-message h2 {
+    color: #b74770;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.final-message p {
+    color: #654b55;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.final-message h3 {
+    color: #b74770;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+/* Smooth animations */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Gallery image animation */
+.gallery img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(180, 70, 110, 0.2);
+}
+
+/* Button animation */
+.button {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(180, 70, 110, 0.25);
+}
+
+/* Mobile phone layout */
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .final-message {
+        margin: 40px 15px;
+        padding: 30px 20px;
+    }
+
+    .final-message h2 {
+        font-size: 25px;
+    }
+
+    .final-message p {
+        font-size: 15px;
+    }
+}
+
